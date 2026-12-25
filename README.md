@@ -124,7 +124,16 @@ Results are staged and only complete files are published; existing files are nev
 | Text not found / cannot redact | The page is a scan: run OCR first |
 | App does not start | Check `%APPDATA%\PDFStudio\pdfstudio.log` |
 
-## Licences (read before distributing)
-**PyMuPDF is AGPL-3.0.** Distributing PDF Studio as a closed-source product requires a commercial licence from
-Artifex; otherwise publish the source under AGPL. Qt/PySide6: LGPL-3.0. Tesseract data: Apache-2.0.
-Lucide icons: ISC. Inter and IBM Plex Sans Arabic: SIL OFL.
+## License
+PDF Studio is released under the [GNU AGPL v3.0](LICENSE).
+
+Third-party components keep their own licences:
+| Component | Licence |
+|---|---|
+| PyMuPDF | AGPL-3.0 (or commercial from Artifex) |
+| Qt / PySide6 | LGPL-3.0 |
+| Tesseract language data | Apache-2.0 |
+| Lucide icons | ISC |
+| Inter, IBM Plex Sans Arabic | SIL OFL 1.1 |
+
+Other Python dependencies are listed in `requirements.txt`, each under its own licence.
