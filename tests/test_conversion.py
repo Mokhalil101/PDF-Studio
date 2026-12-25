@@ -6,8 +6,9 @@ import pptx
 import pymupdf
 import pytest
 from PIL import Image
+from app.utils.file_utils import find_tool
 
-needs_office = pytest.mark.skipif(not shutil.which("soffice"), reason="LibreOffice not installed")
+needs_office = pytest.mark.skipif(not find_tool("soffice"), reason="LibreOffice not installed")
 
 
 @pytest.fixture
